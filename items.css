@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    font-size:62.5%;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f3f3f3;
+    font-family:Arial, Helvetica, sans-serif;
+    overflow-x:hidden;
+}
+
+.mobile-view{
+    width:100%;
+    max-width:48rem;
+    min-height:100vh;
+    margin:0 auto;
+    background:#ffffff;
+    box-shadow:0 0 2rem rgba(0,0,0,0.08);
+}
+
+/* Navbar */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#4A0606;
+    padding:1.2rem 1.6rem;
+    border-bottom:0.1rem solid #ececec;
+}
+
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.logo-section img{
+    height:4.5rem;
+    object-fit:cover;
+}
+
+.logo-section h1{
+    font-size:2rem;
+    font-weight:700;
+    color:#111111;
+}
+
+/* Menu Heading */
+
+.menu-heading{
+    padding:2rem 1.6rem 1rem;
+}
+
+.menu-heading h2{
+    font-family: "Ephesis", cursive;
+    font-size:3.5rem;
+    font-weight:450;
+    color:#4A0606;
+}
+
+/* Menu Container */
+
+.menu-container{
+    width:100%;
+}
+
+/* Menu Cards */
+
+.card{
+    display:flex;
+    align-items:center;
+    gap:1.5rem;
+    padding:1.8rem 1.6rem;
+    border-bottom:0.1rem solid #ececec;
+}
+
+.card img{
+    width:14rem;
+    height:14rem;
+    border-radius:50%;
+    object-fit:cover;
+    flex-shrink:0;
+}
+
+.text{
+    display:flex;
+    flex-direction:column;
+}
+
+.text h2{
+    font-family: "Libre Baskerville", serif;
+    font-size:2rem;
+    font-weight:450;
+    color:#4A0606;
+    margin-bottom:0.5rem;
+}
+
+.text p{
+    font-size:1.6rem;
+    color:#666666;
+}
+
+/* Alternate Right Aligned Rows */
+
+.card.reverse{
+    justify-content:flex-end;
+}
+
+.card.reverse .text{
+    text-align:right;
+}
+
+/* Hover Effect (Optional) */
+
+.card:hover{
+    background:#fafafa;
+}

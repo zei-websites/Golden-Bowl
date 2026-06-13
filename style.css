@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    font-size:62.5%;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+/* MOBILE ONLY */
+body{
+    max-width:40rem;
+    margin:auto;
+}
+
+.container h2{
+    font-family: "Ephesis", cursive;
+    font-size:3.5rem;
+    font-weight:450;
+    color:#4A0606;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    width:100%;
+    background:#4A0606;
+    padding:1.2rem 1.6rem;
+
+    box-shadow:0 0.2rem 0.8rem rgba(0,0,0,0.1);
+}
+
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.logo-section img{
+    height:5rem;
+    object-fit:cover;
+}
+
+.logo-section h1{
+    font-size:2rem;
+    font-weight:700;
+}
+
+/* CONTENT */
+
+.container{
+    padding:1.6rem;
+}
+
+.menu-title{
+    font-size:2.2rem;
+    font-weight:700;
+    margin-bottom:2rem;
+}
+
+/* GRID */
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:1.6rem;
+}
+
+/* POLAROID CARD */
+
+.menu-card{
+    background:#fff;
+    padding:0.8rem;
+    border-radius:0.4rem;
+
+    box-shadow:
+    0 0.4rem 1rem rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+}
+
+.menu-card img{
+    width:100%;
+    height:14rem;
+    object-fit:cover;
+
+    display:block;
+}
+
+.menu-card a{
+    font-family: "Beau Rivage", cursive;
+    display:block;
+
+    text-align:center;
+
+    margin-top:1rem;
+
+    text-decoration:none;
+    color:#4A0606;
+
+    font-size:2rem;
+    font-weight:500;
+}
+
+/* Tap Effect */
+
+.menu-card:active{
+    transform:scale(0.98);
+}
